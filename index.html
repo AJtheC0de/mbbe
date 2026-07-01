@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mimoza Beauty in Sursee: professionelle Beauty-Behandlungen, Laser-Haarentfernung, Nails, Pediküre, Brows und Gesichtsreinigung."
+    />
+    <title>Mimoza Beauty Salon Sursee | Beauty, Nails & Laser-Haarentfernung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Fixed header with mobile navigation and primary booking action. -->
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Mimoza Beauty Startseite">
+        <img src="assets/logo.png" alt="Mimoza Beauty Salon Logo" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-navigation" aria-label="Hauptnavigation" data-nav>
+        <a class="is-active" href="#leistungen">Leistungen</a>
+        <a href="#bewertungen">Bewertungen</a>
+        <a href="#standort">Standort</a>
+        <a href="tel:+41794439448">079 443 94 48</a>
+        <a class="nav-cta" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+          Termin buchen
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero: premium first impression with a clear salon promise and CTA. -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__image" aria-hidden="true">
+          <img src="assets/hero-beauty.png" alt="" />
+        </div>
+        <div class="hero__content reveal">
+          <p class="eyebrow">Beauty Salon in Sursee</p>
+          <h1 id="hero-title">Gepflegte Schönheit mit ruhiger Präzision.</h1>
+          <p class="hero__text">
+            Mimoza Beauty verbindet moderne Behandlungen, ein feines Auge für Details und eine persönliche Beratung in
+            entspannter Salonatmosphäre.
+          </p>
+          <div class="hero__badges" aria-label="Behandlungsschwerpunkte">
+            <span>Laser</span>
+            <span>Brows</span>
+            <span>Nails</span>
+            <span>Skin</span>
+          </div>
+          <div class="hero__actions">
+            <a class="button button--primary" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+              Online buchen
+            </a>
+            <a class="button button--ghost" href="#leistungen">Preise ansehen</a>
+          </div>
+        </div>
+        <div class="hero__card hero-appointment reveal" style="--delay: 120ms">
+          <div class="hero-appointment__status">
+            <span></span>
+            <small>Heute geöffnet</small>
+          </div>
+          <strong>09:00-19:00</strong>
+          <p>Private Beauty-Termine in ruhiger Atmosphäre, mitten in Sursee.</p>
+          <div class="hero-appointment__meta">
+            <span>Bahnhofstrasse 20</span>
+            <a href="tel:+41794439448">079 443 94 48</a>
+          </div>
+          <a class="button button--mini" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+            Termin sichern
+          </a>
+        </div>
+        <div class="hero__mark" aria-hidden="true">MB</div>
+      </section>
+
+      <section class="atelier-strip" aria-label="Salon Highlights">
+        <div class="atelier-strip__item reveal">
+          <span>01</span>
+          <strong>Private Termine</strong>
+          <p>Ruhiger Behandlungsfokus ohne hektisches Salon-Gefühl.</p>
+        </div>
+        <div class="atelier-strip__item reveal" style="--delay: 80ms">
+          <span>02</span>
+          <strong>Feine Resultate</strong>
+          <p>Natürlich, sauber und passend zum persönlichen Stil.</p>
+        </div>
+        <div class="atelier-strip__item reveal" style="--delay: 160ms">
+          <span>03</span>
+          <strong>Premium Care</strong>
+          <p>Hygiene, Beratung und Ausführung mit klarer Linie.</p>
+        </div>
+      </section>
+
+      <!-- Trust-building intro for the salon positioning. -->
+      <section class="intro section-padding">
+        <div class="intro__grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Mimoza Beauty</p>
+            <h2>Ein Salon für gepflegte Resultate und ein gutes Gefühl.</h2>
+          </div>
+          <p class="intro__copy reveal" style="--delay: 80ms">
+            Ob Laser-Haarentfernung, Nägel, Pediküre, Brows oder Gesichtsreinigung: Jede Behandlung wird mit Sorgfalt,
+            hygienischem Anspruch und Blick für natürliche Eleganz umgesetzt.
+          </p>
+        </div>
+        <div class="feature-row">
+          <article class="feature reveal">
+            <span>01</span>
+            <h3>Persönliche Beratung</h3>
+            <p>Behandlungen werden passend zu Haut, Stil und Wunschresultat abgestimmt.</p>
+          </article>
+          <article class="feature reveal" style="--delay: 80ms">
+            <span>02</span>
+            <h3>Moderne Methoden</h3>
+            <p>Fokus auf glatte Haut, gepflegte Hände, definierte Brows und saubere Ergebnisse.</p>
+          </article>
+          <article class="feature reveal" style="--delay: 160ms">
+            <span>03</span>
+            <h3>Ruhige Atmosphäre</h3>
+            <p>Ein hochwertiger Rahmen, in dem Beauty-Termine bewusst entspannter wirken.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Editorial treatment preview using the supplied service images. -->
+      <section class="treatment-preview section-padding" aria-labelledby="preview-title">
+        <div class="preview-copy reveal">
+          <p class="eyebrow">Treatments</p>
+          <h2 id="preview-title">Feine Details, sichtbare Pflege.</h2>
+          <p>
+            Die Behandlungen von Mimoza Beauty leben von präziser Handarbeit und einem natürlichen, gepflegten Ergebnis.
+            Die Bildwelt bringt diese ruhige Salonqualität stärker in die Seite.
+          </p>
+          <a class="text-link" href="#leistungen">Alle Leistungen ansehen</a>
+        </div>
+        <div class="preview-gallery" aria-label="Behandlungsbilder">
+          <figure class="preview-tile preview-tile--large reveal" style="--delay: 80ms">
+            <img src="assets/service-skin.jpg" alt="Gepflegte Haut nach einer Beauty-Behandlung" />
+            <figcaption>Skin Care</figcaption>
+          </figure>
+          <figure class="preview-tile reveal" style="--delay: 160ms">
+            <img src="assets/service-brows.png" alt="Professionelles Formen der Augenbrauen" />
+            <figcaption>Brows</figcaption>
+          </figure>
+          <figure class="preview-tile reveal" style="--delay: 240ms">
+            <img src="assets/service-nails.png" alt="Elegante French-Nägel mit natürlichem Finish" />
+            <figcaption>Nails</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="signature section-padding" aria-labelledby="signature-title">
+        <div class="signature__media reveal">
+          <img src="assets/service-pedicure.png" alt="Premium Pediküre in ruhiger Beauty-Atmosphäre" />
+        </div>
+        <div class="signature__panel reveal" style="--delay: 100ms">
+          <p class="eyebrow">Signature Experience</p>
+          <h2 id="signature-title">Ein Termin, der sich bewusst hochwertig anfühlt.</h2>
+          <p>
+            Von der ersten Beratung bis zum Finish wirkt jeder Schritt reduziert, persönlich und präzise. Kein lautes
+            Studio-Konzept, sondern ein Beauty-Erlebnis mit Ruhe, Nähe und sauberer Ausführung.
+          </p>
+          <ol class="signature-steps">
+            <li><span>Analyse</span><strong>Wunsch, Haut, Stil und Behandlungsziel verstehen.</strong></li>
+            <li><span>Präzision</span><strong>Saubere Technik mit Fokus auf natürliche Eleganz.</strong></li>
+            <li><span>Finish</span><strong>Gepflegtes Ergebnis, das im Alltag hochwertig wirkt.</strong></li>
+          </ol>
+          <a class="button button--light" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+            Signature Termin buchen
+          </a>
+        </div>
+      </section>
+
+      <section class="skin-editorial section-padding" aria-labelledby="skin-editorial-title">
+        <div class="skin-editorial__heading reveal">
+          <p class="eyebrow">Skin Focus</p>
+          <h2 id="skin-editorial-title">Nah an der Haut. Präzise im Ergebnis.</h2>
+        </div>
+        <div class="skin-editorial__gallery">
+          <figure class="skin-shot skin-shot--tall reveal">
+            <img src="assets/1.jpg" alt="Detailaufnahme gepflegter Augenbrauen und Haut" />
+            <figcaption>Brow Precision</figcaption>
+          </figure>
+          <figure class="skin-shot reveal" style="--delay: 90ms">
+            <img src="assets/2.jpg" alt="Natürliche Haut und Augenpartie mit weichen Blüten" />
+            <figcaption>Natural Glow</figcaption>
+          </figure>
+          <figure class="skin-shot skin-shot--wide reveal" style="--delay: 180ms">
+            <img src="assets/3.jpg" alt="Gepflegte Haut am Rücken mit Wasserperlen" />
+            <figcaption>Smooth Skin</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Services are grouped from the supplied price list for SEO and readability. -->
+      <section class="services section-padding" id="leistungen" aria-labelledby="services-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Leistungen & Preise</p>
+          <h2 id="services-title">Klare Auswahl, transparente Preise.</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/service-skin.jpg" alt="Strahlende, gepflegte Haut" />
+            </div>
+            <div class="service-card__top">
+              <h3>Gesichtsreinigung</h3>
+              <p>Intensive Pflege für ein frisches, geklärtes Hautgefühl.</p>
+            </div>
+            <ul class="price-list">
+              <li><span>Gesichtsreinigung mit Dampf und drei Masken</span><strong>120 CHF</strong></li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 60ms">
+            <div class="service-card__media">
+              <img src="assets/service-brows.png" alt="Präzise Augenbrauenbehandlung" />
+            </div>
+            <div class="service-card__top">
+              <h3>Augenbrauen</h3>
+              <p>Form, Farbe und Definition für einen gepflegten Ausdruck.</p>
+            </div>
+            <ul class="price-list">
+              <li><span>Henna Brows</span><strong>35 CHF</strong></li>
+              <li><span>Brow Extension ab</span><strong>50 CHF</strong></li>
+              <li><span>Augenbrauen zupfen</span><strong>25 CHF</strong></li>
+              <li><span>Augenbrauen mit Wachs und Farbe</span><strong>45 CHF</strong></li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 120ms">
+            <div class="service-card__media">
+              <img src="assets/service-pedicure.png" alt="Sanfte Pediküre im Beauty Salon" />
+            </div>
+            <div class="service-card__top">
+              <h3>Pediküre</h3>
+              <p>Gepflegte Füsse mit sauberer Ausarbeitung.</p>
+            </div>
+            <ul class="price-list">
+              <li><span>Pediküre komplett</span><strong>120 CHF</strong></li>
+              <li><span>Pediküre nur Fersen / Hornhaut</span><strong>85 CHF</strong></li>
+              <li><span>Nur Nägel</span><strong>65 CHF</strong></li>
+              <li><span>French Nägel</span><strong>75 CHF</strong></li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/service-nails.png" alt="Elegantes Nageldesign in Nude und French" />
+            </div>
+            <div class="service-card__top">
+              <h3>Nägel</h3>
+              <p>Elegante Gel- und Gellack-Looks von natürlich bis ausdrucksstark.</p>
+            </div>
+            <ul class="price-list">
+              <li><span>Neues Set Gelnägel Nude Natural</span><strong>100 CHF</strong></li>
+              <li><span>French Farben</span><strong>105 CHF</strong></li>
+              <li><span>Lange Nägel</span><strong>+10 CHF</strong></li>
+              <li><span>Spezielles Design</span><strong>+20 CHF</strong></li>
+              <li><span>Gellack Hände</span><strong>75 CHF</strong></li>
+              <li><span>Nägel entfernen</span><strong>40 CHF</strong></li>
+              <li><span>Nägel auffüllen Nude und Farben</span><strong>85 CHF</strong></li>
+              <li><span>Auffüllen French Farben</span><strong>90 CHF</strong></li>
+            </ul>
+          </article>
+
+          <article class="service-card service-card--wide reveal" style="--delay: 80ms">
+            <div class="service-card__media service-card__media--wide">
+              <img src="assets/hero-beauty.png" alt="Ruhige Beauty-Salon Atmosphäre" />
+            </div>
+            <div class="service-card__top">
+              <h3>Laser-Haarentfernung</h3>
+              <p>Für glatte Haut an ausgewählten Körperzonen oder als umfassende Behandlung.</p>
+            </div>
+            <ul class="price-list price-list--columns">
+              <li><span>Ganzer Körper</span><strong>99 CHF</strong></li>
+              <li><span>Beine komplett</span><strong>99 CHF</strong></li>
+              <li><span>Unterschenkel</span><strong>49 CHF</strong></li>
+              <li><span>Oberschenkel</span><strong>49 CHF</strong></li>
+              <li><span>Ganze Arme</span><strong>99 CHF</strong></li>
+              <li><span>Unterarme</span><strong>49 CHF</strong></li>
+              <li><span>Oberarme</span><strong>49 CHF</strong></li>
+              <li><span>Achseln</span><strong>30 CHF</strong></li>
+              <li><span>Rücken</span><strong>49 CHF</strong></li>
+              <li><span>Bauch - Brust</span><strong>49 CHF</strong></li>
+              <li><span>Bauch - Rücken - Brust</span><strong>99 CHF</strong></li>
+              <li><span>Intim</span><strong>30 CHF</strong></li>
+              <li><span>Gesicht</span><strong>30 CHF</strong></li>
+              <li><span>Po Falten</span><strong>30 CHF</strong></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Booking band keeps the main conversion action visible after the price section. -->
+      <section class="booking-band reveal" aria-label="Termin buchen">
+        <div>
+          <p class="eyebrow">Onlinebuchung</p>
+          <h2>Dein nächster Beauty-Termin wartet.</h2>
+        </div>
+        <a class="button button--light" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+          Termin online buchen
+        </a>
+      </section>
+
+      <!-- Supplied reviews plus clearly marked demo testimonials for layout preview. -->
+      <section class="reviews section-padding" id="bewertungen" aria-labelledby="reviews-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Bewertungen</p>
+          <h2 id="reviews-title">Kundinnenstimmen, die Vertrauen schaffen.</h2>
+        </div>
+        <div class="review-carousel reveal" aria-label="Bewertungen Carousel">
+          <div class="review-track">
+            <article class="review-card">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <blockquote>
+                Sehr schöner Beautysalon mit angenehmer Atmosphäre. Mimoza überzeugt durch ihre freundliche, offene Art
+                und hohe Kompetenz. Man fühlt sich bestens beraten und professionell behandelt.
+              </blockquote>
+              <footer>
+                <strong>Livia</strong>
+                <span>Laser-Haarentfernung</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <blockquote>Professionelle Behandlung und ein sehr angenehmes Gefühl im Salon.</blockquote>
+              <footer>
+                <strong>Ronja Vogel</strong>
+                <span>Laser-Haarentfernung</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Meine Nägel sehen jedes Mal sehr sauber und elegant aus. Besonders schön finde ich die ruhige, professionelle Arbeitsweise.</blockquote>
+              <footer>
+                <strong>Sarina M.</strong>
+                <span>Nägel</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Sehr angenehme Pediküre, schöne Atmosphäre und ein gepflegtes Ergebnis. Ich habe mich direkt wohlgefühlt.</blockquote>
+              <footer>
+                <strong>Elena K.</strong>
+                <span>Pediküre</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Die Beratung war ehrlich und freundlich. Nach der Gesichtsreinigung hat sich meine Haut frisch und gepflegt angefühlt.</blockquote>
+              <footer>
+                <strong>Nora S.</strong>
+                <span>Gesichtsreinigung</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo">
+              <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Meine Augenbrauen wurden sehr präzise geformt. Das Ergebnis wirkt natürlich und passt perfekt zu meinem Gesicht.</blockquote>
+              <footer>
+                <strong>Amira B.</strong>
+                <span>Augenbrauen</span>
+              </footer>
+            </article>
+            <article class="review-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <blockquote>
+                Sehr schöner Beautysalon mit angenehmer Atmosphäre. Mimoza überzeugt durch ihre freundliche, offene Art
+                und hohe Kompetenz. Man fühlt sich bestens beraten und professionell behandelt.
+              </blockquote>
+              <footer>
+                <strong>Livia</strong>
+                <span>Laser-Haarentfernung</span>
+              </footer>
+            </article>
+            <article class="review-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <blockquote>Professionelle Behandlung und ein sehr angenehmes Gefühl im Salon.</blockquote>
+              <footer>
+                <strong>Ronja Vogel</strong>
+                <span>Laser-Haarentfernung</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Meine Nägel sehen jedes Mal sehr sauber und elegant aus. Besonders schön finde ich die ruhige, professionelle Arbeitsweise.</blockquote>
+              <footer>
+                <strong>Sarina M.</strong>
+                <span>Nägel</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Sehr angenehme Pediküre, schöne Atmosphäre und ein gepflegtes Ergebnis. Ich habe mich direkt wohlgefühlt.</blockquote>
+              <footer>
+                <strong>Elena K.</strong>
+                <span>Pediküre</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Die Beratung war ehrlich und freundlich. Nach der Gesichtsreinigung hat sich meine Haut frisch und gepflegt angefühlt.</blockquote>
+              <footer>
+                <strong>Nora S.</strong>
+                <span>Gesichtsreinigung</span>
+              </footer>
+            </article>
+            <article class="review-card review-card--demo" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <span class="review-label">Demo-Bewertung</span>
+              <blockquote>Meine Augenbrauen wurden sehr präzise geformt. Das Ergebnis wirkt natürlich und passt perfekt zu meinem Gesicht.</blockquote>
+              <footer>
+                <strong>Amira B.</strong>
+                <span>Augenbrauen</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practical contact information and opening hours. -->
+      <section class="location section-padding" id="standort" aria-labelledby="location-title">
+        <div class="location__content reveal">
+          <p class="eyebrow">Kontakt & Standort</p>
+          <h2 id="location-title">Mitten in Sursee, einfach erreichbar.</h2>
+          <address>
+            <strong>Mimoza Beauty</strong><br />
+            Bahnhofstrasse 20<br />
+            6210 Sursee
+          </address>
+          <div class="contact-actions">
+            <a class="button button--primary" href="tel:+41794439448">Anrufen</a>
+            <a class="button button--ghost" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer">
+              Online buchen
+            </a>
+          </div>
+        </div>
+
+        <div class="hours-card reveal" style="--delay: 100ms">
+          <h3>Öffnungszeiten</h3>
+          <dl>
+            <div><dt>Montag</dt><dd>09:00-19:00</dd></div>
+            <div><dt>Dienstag</dt><dd>09:00-19:00</dd></div>
+            <div><dt>Mittwoch</dt><dd>Geschlossen</dd></div>
+            <div><dt>Donnerstag</dt><dd>09:00-19:00</dd></div>
+            <div><dt>Freitag</dt><dd>09:00-19:00</dd></div>
+            <div><dt>Samstag</dt><dd>09:00-17:00</dd></div>
+            <div><dt>Sonntag</dt><dd>09:00-19:00</dd></div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/logo.png" alt="Mimoza Beauty Salon Logo" />
+        <p>Premium Beauty Salon in Sursee.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#bewertungen">Bewertungen</a>
+        <a href="tel:+41794439448">079 443 94 48</a>
+      </div>
+    </footer>
+
+    <a class="floating-booking" href="https://mimoza-beauty-salon-sursee.hairlist.ch/termin" target="_blank" rel="noreferrer" data-floating-booking>
+      <span>Termin buchen</span>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
